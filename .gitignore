@@ -1,0 +1,32 @@
+# 依赖
+node_modules
+
+# 构建产物
+dist
+dist-ssr
+
+# 本地环境与缓存
+*.local
+.env
+.env.*
+.vite
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 工具与编辑器生成
+.trae/
+.screenshots/
+.trae-html-share-packages/
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本地依赖安装路径记录
+依赖安装路径.txt
